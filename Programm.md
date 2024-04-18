@@ -1,4 +1,4 @@
-Freitag, 26.04.2024
+### Freitag, 26.04.2024
 - Anreise nach Dijon, Ankunft um die Mittagszeit
 - 12:30 Restaurant L'Alsacien
 - Check-in Hotel
@@ -7,7 +7,7 @@ Freitag, 26.04.2024
 - Nachtleben Dijon
 
 
-Samstag, 27.04.2024
+### Samstag, 27.04.2024
 - bei Bedarf Bierausschwitzen
 - 12:00 Restaurant Café de l'Industrie
 - 15:00 Axtwerfen
@@ -15,6 +15,6 @@ Samstag, 27.04.2024
 - 20:00 Restaurant La Bourgogne
 - Nachtleben Dijon
 
-Sonntag, 28.04.2024
+### Sonntag, 28.04.2024
 - Zmorge
 - Rückreise in die Schweiz
