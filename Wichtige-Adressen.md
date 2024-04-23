@@ -16,3 +16,11 @@ Feuerwehr: 18
 Polizei: 17
 
 Europaweite Notfallnummer: 112
+
+### Barideen
+The Barbarian’s Pub
+Flannery’s
+Deep Inside Klub Rock
+Pub Mac Callaghan
+Les Berthom
+Au Fût et à Mesure
