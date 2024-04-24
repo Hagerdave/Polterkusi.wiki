@@ -1,5 +1,8 @@
 ### Hotel
 
+Aparthotel Adagio Access
+
+33 rue de Mulhouse
 
 
 ### Taxi
